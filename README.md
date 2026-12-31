@@ -13,7 +13,7 @@ An AI-powered pipeline turns a song's original singing, lyrics and music sheet i
 - **Needs** Windows 10 or 11, 64-bit. About 300 MB to install, and several GB more for the video tools and models, downloaded the first time they are needed.
 - **Your songs stay on your computer**, and every AI model runs there. The [privacy policy](https://truc.studio/en/truckara/privacy/) says what Trúc Kara sends, and when.
 - **Pricing:** a license key is US$11.99 a year, for one PC at a time, renewed each year; cancel anytime. See [truc.studio](https://truc.studio/en/truckara/#pricing).
-- **Download** the setup file, `TrucKara-<version>-setup.exe`, from [the latest release](https://github.com/lesyhau/truckara-releases/releases/latest). Every feature is free for 7 days on each PC; after that, exporting and uploading need a license key.
+- **Download** the setup file, `TrucKara-<version>-setup.exe`, from [the latest release](https://github.com/Truc-Studio/truckara-releases/releases/latest). Every feature is free for 7 days on each PC; after that, exporting and uploading need a license key.
 
 This repository holds the downloads, not the source code. To report a problem, use **Help > Report a problem** in the app, or [the form on truc.studio](https://truc.studio/en/report/?app=trucca).
 
@@ -27,7 +27,7 @@ Quy trình dùng AI biến tiếng hát gốc, lời và bản nhạc của bài
 - **Cần có** Windows 10 hoặc 11, 64-bit. Cài đặt cần khoảng 300 MB, và thêm vài GB cho công cụ làm video và các mô hình, được tải về khi cần lần đầu.
 - **Bài hát nằm lại trên máy của bạn**, và mọi mô hình AI đều chạy trên máy. [Chính sách quyền riêng tư](https://truc.studio/truckara/privacy/) nói rõ Trúc Kara gửi gì, và khi nào.
 - **Giá:** mã giấy phép 11,99 USD mỗi năm, dùng trên một máy tính tại một thời điểm, gia hạn mỗi năm; hủy bất cứ lúc nào. Xem trên [truc.studio](https://truc.studio/truckara/#pricing).
-- **Tải về** tệp cài đặt, `TrucKara-<version>-setup.exe`, từ [bản phát hành mới nhất](https://github.com/lesyhau/truckara-releases/releases/latest). Mọi tính năng đều miễn phí trong 7 ngày trên mỗi máy tính; sau đó, xuất video và tải lên cần mã giấy phép.
+- **Tải về** tệp cài đặt, `TrucKara-<version>-setup.exe`, từ [bản phát hành mới nhất](https://github.com/Truc-Studio/truckara-releases/releases/latest). Mọi tính năng đều miễn phí trong 7 ngày trên mỗi máy tính; sau đó, xuất video và tải lên cần mã giấy phép.
 
 Kho này chứa tệp tải về, không có mã nguồn. Để báo lỗi, dùng **Trợ giúp > Báo lỗi** trong ứng dụng, hoặc [biểu mẫu trên truc.studio](https://truc.studio/report/?app=trucca).
 

@@ -3,6 +3,8 @@
 <p align="center">Karaoke videos from the original singing, made with AI.<br>Video karaoke từ tiếng hát gốc, làm bằng AI.</p>
 <p align="center"><a href="https://truc.studio/en/truckara/">truc.studio/truckara</a></p>
 
+<p align="center"><img src="screenshot.png" width="860" alt="The Trúc Kara editor: the video's preview, the lyrics line by line, and the timeline with every word"></p>
+
 ## English
 
 An AI-powered pipeline turns a song's original singing, lyrics and music sheet into karaoke videos: the voice separated, every word timed to the singing, the notes read off the sheet. Check the result in the editor, choose a template, then export or upload to YouTube.
